@@ -1,0 +1,186 @@
+@charset "UTF-8";
+
+*{
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 100%;
+}
+body{
+    font-family: sans-serif;
+    color: #707070;
+    font-size: 16px;
+    background-color: #faf7f2;
+}
+
+.wrapper{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+img{
+    max-width: 100%;
+    vertical-align: bottom;
+}
+li{
+    list-style-type: none;
+}
+
+a{
+    text-decoration: none;
+    color:#707070;
+}
+
+a:hover{
+    opacity: .7;
+}
+
+/* header */
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 35px 0;
+}
+
+header .logo{
+    max-width: 160px;
+    line-height: 0;
+}
+
+header .logo a{
+    display: block;
+}
+
+header .nav{
+    display: flex;
+    align-items: center;
+}
+
+header .nav li{
+    font-size: 16px;
+    margin-left: 40px;
+}
+
+.main_visual{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 80px;
+}
+
+.main_visual .introduction{
+    width: 40%;
+    text-align: center;
+}
+
+.main_visual .catch_phrase{
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.main_visual img{
+    display: block;
+    width: 40%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 16px;
+    box-shadow: 0 0 40px 10px rgba(0, 0, 0, 0.18);
+}
+
+.main_visual .text{
+    font-size: 20px;
+    line-height: 2;
+}
+
+.section_title {
+  font-weight: normal;
+  margin-bottom: 40px;
+}
+
+.section_title .en {
+  display: block;
+  font-size: 44px;
+}
+
+.section_title .ja {
+  display: block;
+  font-size: 16px;
+}
+
+/*----------------------
+Profile
+----------------------*/
+#profile {
+  display: flex;
+  align-items: center;
+  margin-bottom: 120px;
+}
+#profile .img {
+  width: 50%;
+}
+
+#profile .img img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 0 40px 10px rgba(0, 0, 0, 0.18);
+}
+#profile .detail {
+  width: 50%;
+  padding-left: 80px;
+}
+#profile .detail p {
+  font-size: 16px;
+  line-height: 2;
+}
+
+#works {
+  margin-bottom: 120px;
+}
+
+/*** Flexbox配置 ***/
+.works_list {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+
+/*** 横幅と余白 ***/
+.works_list li {
+  width: 32%;
+  margin-right: 2%;
+  overflow: hidden;
+}
+
+/*** 画像の周囲を数ピクセルトリミング ***/
+.works_list li img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  transform: scale(1.04);
+}
+
+.works_list li:nth-child(3n) {
+  margin-right: 0;
+}
+
+.works_list li:nth-of-type(n + 4) {
+  margin-top: 2%;
+}
+footer{
+    font-size: 13px;
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+footer .copy_right{
+    font-size: 13px;
+}
